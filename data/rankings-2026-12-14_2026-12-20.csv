@@ -1,0 +1,5 @@
+model,metric,value,unit,window_start_utc,window_end_utc,source,note
+Claude Opus 5.5,success_rate,97.53,percent,2026-12-14,2026-12-20,https://www.codebyai.net/rankings,"Partial export: value as specified by the maintainer for this window; rank, billed calls and mean cost for this window are not available; the full table has not been exported."
+Claude Sonnet 5.5,success_rate,100,percent,2026-12-14,2026-12-20,https://www.codebyai.net/rankings,"Partial export: value as specified by the maintainer for this window; rank, billed calls and mean cost for this window are not available; the full table has not been exported."
+Claude Fable 5.2,success_rate,93.94,percent,2026-12-14,2026-12-20,https://www.codebyai.net/rankings,"Partial export: value as specified by the maintainer for this window; rank, billed calls and mean cost for this window are not available; the full table has not been exported."
+Claude Opus 5.5,median_first_byte,6562,ms,2026-12-14,2026-12-20,https://www.codebyai.net/rankings,"Partial export: value as specified by the maintainer for this window; rank, billed calls and mean cost for this window are not available; the full table has not been exported."
